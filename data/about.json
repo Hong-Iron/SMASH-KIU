@@ -1,0 +1,34 @@
+{
+ "region": "경북 경산시 하양읍",
+ "nameEn": "Kyungil University",
+ "added": "2026-10-24T16:30",
+ "rank": 98,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "DCU",
+   "campus": "대구가톨릭대학교 효성캠퍼스",
+   "km": 0.8
+  },
+  {
+   "code": "DAEGU",
+   "campus": "대구대학교 경산캠퍼스",
+   "km": 4.5
+  },
+  {
+   "code": "DAEKYEUNG",
+   "campus": "대경대학교",
+   "km": 8.4
+  },
+  {
+   "code": "YU",
+   "campus": "영남대학교 경산캠퍼스",
+   "km": 9.6
+  },
+  {
+   "code": "DHU",
+   "campus": "대구한의대학교 삼성캠퍼스",
+   "km": 12.7
+  }
+ ]
+}
